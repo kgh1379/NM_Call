@@ -1,0 +1,6 @@
+PyQt5>=5.15.0
+sounddevice>=0.4.1
+soundfile>=0.10.3
+google-cloud-texttospeech>=2.16.0
+langdetect>=1.0.9
+requests>=2.25.1 
